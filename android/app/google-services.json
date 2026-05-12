@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024009461377",
+    "project_id": "fire-store-student-app",
+    "storage_bucket": "fire-store-student-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024009461377:android:74f77915570370a9977780",
+        "android_client_info": {
+          "package_name": "com.example.firebase_student_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHlqhal15z262AthWqwRV3w9aW0smbIpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
